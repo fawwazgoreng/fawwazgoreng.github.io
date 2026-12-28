@@ -2,7 +2,7 @@
     "slug": "fadarosi",
     "title": "Fadarosi",
     "description": "A cinematic dark fantasy experience inspired by Pick Me Up: Infinite Gacha. ",
-    "status": "Completed",
+    "status": "Stable",
     "techStack": [
         "typescript",
         "react",
