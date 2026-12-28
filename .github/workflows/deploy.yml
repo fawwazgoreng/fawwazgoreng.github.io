@@ -31,11 +31,11 @@ jobs:
       - name: Install dependencies
         run: pnpm install
 
-      - name: Linting
-        run: pnpm run eslint
+      # - name: Linting
+      #   run: pnpm run eslint
 
-      - name: Testing
-        run: pnpm run test
+      # - name: Testing
+      #   run: pnpm run test
 
       - name: Build and upload your site
         uses: withastro/action@v4

@@ -11,7 +11,7 @@
     "preview": "astro preview",
     "astro": "astro",
     "test": "vitest run",
-    "lint": "eslint"
+    "eslint": "eslint"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.4",
